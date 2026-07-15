@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: f3937415971632949b1690e83d8fc24c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7632832232548865422
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_0
+  - first:
+      213: -2578353229178479995
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_1
+  - first:
+      213: -975984846222048273
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_2
+  - first:
+      213: -581695058011587767
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_3
+  - first:
+      213: 7789503493947434140
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_4
+  - first:
+      213: -3013216436449187486
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_5
+  - first:
+      213: -8014949318937010884
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_6
+  - first:
+      213: -1197814387528867596
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_7
+  - first:
+      213: 6637868603407012966
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_8
+  - first:
+      213: -6568201069222512375
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_9
+  - first:
+      213: 929184340762210274
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_10
+  - first:
+      213: -208817949069165549
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_11
+  - first:
+      213: -4787223758742822075
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_12
+  - first:
+      213: 818324790735828092
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_13
+  - first:
+      213: 6163365743095662515
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_14
+  - first:
+      213: 7985073818175724590
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_15
+  - first:
+      213: 3872489714751968118
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_16
+  - first:
+      213: -7861857954934845854
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_17
+  - first:
+      213: 1405044104144949218
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_18
+  - first:
+      213: 1817398319242585094
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_19
+  - first:
+      213: -4906165254047311465
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_20
+  - first:
+      213: -6150429849523722759
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_21
+  - first:
+      213: -8272372070094096369
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_22
+  - first:
+      213: 1278016876666585809
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_23
+  - first:
+      213: -2432627774503500024
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_24
+  - first:
+      213: -7573766897974555363
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_25
+  - first:
+      213: -3008068127881626093
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_26
+  - first:
+      213: 6094625105766539196
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_27
+  - first:
+      213: -359725933908863780
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_28
+  - first:
+      213: -319152540152972312
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_29
+  - first:
+      213: -5267149731145899616
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_30
+  - first:
+      213: -559675355325025468
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_31
+  - first:
+      213: 775520681085876461
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_32
+  - first:
+      213: 615472140287823695
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_33
+  - first:
+      213: -8527644468538476348
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_34
+  - first:
+      213: 7457012794696175918
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_35
+  - first:
+      213: 8857850364487509167
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_36
+  - first:
+      213: -2527942888953089497
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_37
+  - first:
+      213: -3843764360010190770
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_38
+  - first:
+      213: 2431603915855633124
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_39
+  - first:
+      213: 6915904395075693112
+    second: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_40
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 324
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e851a3b99744de960800000000000000
+      internalID: 7632832232548865422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 324
+        width: 77
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ad5551669d73cd0800000000000000
+      internalID: -2578353229178479995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 324
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe345ce04fa9472f0800000000000000
+      internalID: -975984846222048273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 324
+        width: 51
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b7e9b3d676de7f0800000000000000
+      internalID: -581695058011587767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 324
+        width: 54
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94a66d3820e91c60800000000000000
+      internalID: 7789503493947434140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 324
+        width: 58
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269e312ad97ee26d0800000000000000
+      internalID: -3013216436449187486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 324
+        width: 56
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d10083f0e25c090800000000000000
+      internalID: -8014949318937010884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 285
+        width: 56
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f06d7c2922806fe0800000000000000
+      internalID: -1197814387528867596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 263
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6641bcb63527e1c50800000000000000
+      internalID: 6637868603407012966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 263
+        width: 35
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 909b6a76def09d4a0800000000000000
+      internalID: -6568201069222512375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 263
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efacf12c3025ec00800000000000000
+      internalID: 929184340762210274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 263
+        width: 57
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31cb1038e212a1df0800000000000000
+      internalID: -208817949069165549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 263
+        width: 56
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543e2dfea5d509db0800000000000000
+      internalID: -4787223758742822075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 264
+        width: 58
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7474bebf064b5b00800000000000000
+      internalID: 818324790735828092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 264
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7470a0d7ca88550800000000000000
+      internalID: 6163365743095662515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 222
+        width: 56
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2cd2a5b45ea0de60800000000000000
+      internalID: 7985073818175724590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 203
+        width: 58
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6731524d0e8ddb530800000000000000
+      internalID: 3872489714751968118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 203
+        width: 31
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e878908d115e290800000000000000
+      internalID: -7861857954934845854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 203
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef01512b28bf7310800000000000000
+      internalID: 1405044104144949218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 203
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604a8d17422b83910800000000000000
+      internalID: 1817398319242585094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 203
+        width: 42
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799552702bcc9ebb0800000000000000
+      internalID: -4906165254047311465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 203
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5ed2363a845aaa0800000000000000
+      internalID: -6150429849523722759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 141
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08bd206e61a23d80800000000000000
+      internalID: -8272372070094096369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 141
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d28aaef39d6cb110800000000000000
+      internalID: 1278016876666585809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 141
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80748fd7de19d3ed0800000000000000
+      internalID: -2432627774503500024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 141
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1d4d92422394e690800000000000000
+      internalID: -7573766897974555363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 141
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ef071a9f13146d0800000000000000
+      internalID: -3008068127881626093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 141
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbf54643e35749450800000000000000
+      internalID: 6094625105766539196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 140
+        width: 36
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd4ddd44b2ff10bf0800000000000000
+      internalID: -359725933908863780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 80
+        width: 45
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebb407a474229bf0800000000000000
+      internalID: -319152540152972312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 80
+        width: 29
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a12140e93357e6b0800000000000000
+      internalID: -5267149731145899616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 80
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443bf48ca32ab38f0800000000000000
+      internalID: -559675355325025468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 80
+        width: 28
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8b71853f333ca00800000000000000
+      internalID: 775520681085876461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 80
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f410396a89a8800800000000000000
+      internalID: 615472140287823695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 18
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c870f98988b7a980800000000000000
+      internalID: -8527644468538476348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 18
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e219869b0a1ac7760800000000000000
+      internalID: 7457012794696175918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 18
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4a7d0c9f76dea70800000000000000
+      internalID: 8857850364487509167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 18
+        width: 50
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722f97b0651faecd0800000000000000
+      internalID: -2527942888953089497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 18
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4039410ea438aac0800000000000000
+      internalID: -3843764360010190770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 18
+        width: 56
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea1607d0eaceb120800000000000000
+      internalID: 2431603915855633124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 18
+        width: 45
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aac01c76a3aff50800000000000000
+      internalID: 6915904395075693112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_0: 7632832232548865422
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_1: -2578353229178479995
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_10: 929184340762210274
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_11: -208817949069165549
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_12: -4787223758742822075
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_13: 818324790735828092
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_14: 6163365743095662515
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_15: 7985073818175724590
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_16: 3872489714751968118
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_17: -7861857954934845854
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_18: 1405044104144949218
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_19: 1817398319242585094
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_2: -975984846222048273
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_20: -4906165254047311465
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_21: -6150429849523722759
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_22: -8272372070094096369
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_23: 1278016876666585809
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_24: -2432627774503500024
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_25: -7573766897974555363
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_26: -3008068127881626093
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_27: 6094625105766539196
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_28: -359725933908863780
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_29: -319152540152972312
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_3: -581695058011587767
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_30: -5267149731145899616
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_31: -559675355325025468
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_32: 775520681085876461
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_33: 615472140287823695
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_34: -8527644468538476348
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_35: 7457012794696175918
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_36: 8857850364487509167
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_37: -2527942888953089497
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_38: -3843764360010190770
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_39: 2431603915855633124
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_4: 7789503493947434140
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_40: 6915904395075693112
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_5: -3013216436449187486
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_6: -8014949318937010884
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_7: -1197814387528867596
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_8: 6637868603407012966
+      Fantasy-Knight-Sprite-Sheets-Pixel-Art7-1536x1024-removebg-preview_9: -6568201069222512375
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
